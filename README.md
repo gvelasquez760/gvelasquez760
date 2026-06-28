@@ -24,4 +24,3 @@
 
 [![Website](https://img.shields.io/badge/Website-condorcode.net-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white)](https://condorcode.net)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gary-velasquez-lopez)
-[![Email](https://img.shields.io/badge/Email-contacto@condorcode.net-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contacto@condorcode.net)
