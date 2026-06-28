@@ -1,8 +1,7 @@
 <h1 align="center">Hi, I'm Gary Velásquez 👋</h1>
 
 <p align="center">
-  Founder &amp; CTO @ Batwise · building <a href="https://condorcode.net">CondorCode</a><br>
-  Full-stack developer — AWS Certified Developer Associate — Chile 🇨🇱
+  Founder &amp; CTO @ Batwise · building <a href="https://condorcode.net">CondorCode</a>
 </p>
 
 ---
