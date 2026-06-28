@@ -20,15 +20,6 @@
 
 ---
 
-## 🚀 What I'm building
-
-- **Batwise** — startup where I'm Founder &amp; CTO, focused on automation and workflow optimization.
-- **[CondorCode](https://condorcode.net)** — IT consulting, project development &amp; staffing for the Chilean market. Products include **Sentro** (services marketplace) and **CuidaLucas** (personal finance via WhatsApp).
-
-> ℹ️ Most of my work lives in private organization repositories, so this public profile only shows a slice of it.
-
----
-
 ## 📫 Connect
 
 [![Website](https://img.shields.io/badge/Website-condorcode.net-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white)](https://condorcode.net)
