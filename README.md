@@ -24,4 +24,4 @@
 [![Batwise](https://img.shields.io/badge/Batwise-batwise.ai-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white)](https://batwise.ai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gary-velasquez-lopez)
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/gvelasquez760)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_my_work-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/gvelasquez760)
