@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Gary Velásquez 👋</h1>
 
 <p align="center">
-  Founder &amp; CTO @ Batwise · building <a href="https://condorcode.net">CondorCode</a>
+  Founder at <a href="https://batwise.ai">Batwise</a>
 </p>
 
 ---
@@ -21,5 +21,5 @@
 
 ## 📫 Connect
 
-[![Website](https://img.shields.io/badge/Website-condorcode.net-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white)](https://condorcode.net)
+[![Batwise](https://img.shields.io/badge/Batwise-batwise.ai-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white)](https://batwise.ai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gary-velasquez-lopez)
